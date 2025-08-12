@@ -1,5 +1,5 @@
 /**
- * @author xanny(arjun)]
+ * @author xanny(arjun)
  */
 public class arjun {
     public static void main(String args[]){
